@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rifat Ali Nurjaman — Portfolio</title>
+  <meta
+    name="description"
+    content="Portofolio pribadi Rifat Ali Nurjaman — Mahasiswa S1 Pendidikan Sistem dan Teknologi Informasi UPI Purwakarta. Full-Stack Web Developer, Network Engineer (MTCNA), AI Enthusiast & UI/UX Designer."
+  />
+  <link rel="icon" type="image/jpeg" href="assets/avatar-nav.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Floating Pill Navbar with Sliding Mascot (Reference 00:00-00:41) -->
+  <header class="floating-nav-wrap" id="floatingNavWrap">
+    <nav class="floating-nav" id="floatingNav" aria-label="Primary Navigation">
+      <!-- Cute Mascot Indicator that glides over active tab -->
+      <div class="nav-mascot" id="navMascot" aria-hidden="true">
+        <div class="mascot-head">
+          <span class="mascot-eye"></span>
+          <span class="mascot-eye"></span>
+        </div>
+        <div class="mascot-tail"></div>
+      </div>
+
+      <div class="nav-active-pill" id="navActivePill" aria-hidden="true"></div>
+
+      <a href="#home" class="fnav-link active" data-section="home" data-i18n-nav="home">Home</a>
+      <a href="#about" class="fnav-link" data-section="about" data-i18n-nav="about">About</a>
+      <a href="#portfolio" class="fnav-link" data-section="portfolio" data-i18n-nav="portfolio">Portfolio</a>
+      <a href="#contact" class="fnav-link" data-section="contact" data-i18n-nav="contact">Contact</a>
+
+      <button class="lang-switch-pill" id="langToggle" type="button" title="Switch Language (ID / EN)" aria-label="Switch Language">
+        <span id="langCode">ID</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         SECTION 1: CINEMATIC 3-LAYER SCROLL HERO (Reference 00:00 - 00:03)
+         Layer 1: Forest Background | Layer 2: Rising Text | Layer 3: Rifat Cutout
+         ===================================================================== -->
+    <section class="hero-cinema" id="home">
+      <div class="hero-sticky" id="heroSticky">
+        <!-- Layer 1: Full Forest Trail Background -->
+        <img
+          src="assets/hero-bg.jpg"
+          alt="Forest Trail Background"
+          class="hero-layer-bg"
+          id="heroLayerBg"
+        />
+        <div class="hero-atmos-overlay" aria-hidden="true"></div>
+
+        <!-- Layer 2: Giant Text Rising BEHIND Rifat -->
+        <div class="hero-text-behind" id="heroTextBehind">
+          <h1 class="hero-cinema-title">
+            WELCOME TO MY<br />PORTFOLIO
+          </h1>
+        </div>
+
+        <!-- Layer 3: Foreground Transparent Cutout of Rifat IN FRONT of Text -->
+        <img
+          src="assets/hero-person.png"
+          alt="Rifat Ali Nurjaman"
+          class="hero-layer-person"
+          id="heroLayerPerson"
+        />
+
+        <!-- Cinematic Bottom Gradient & Transition Fade to #05070d -->
+        <div class="hero-vignette" aria-hidden="true"></div>
+        <div class="hero-fade-curtain" id="heroFadeCurtain" aria-hidden="true"></div>
+
+        <a href="#about" class="hero-scroll-cue" id="heroScrollCue" aria-label="Scroll to About Me">
+          <span class="scroll-mouse"><i></i></span>
+          <small>Scroll</small>
+        </a>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         DARK TOPOGRAPHIC ZONE (00:03 - 00:26):
+         About Me + Education/Experience + Skills + 3D Interactive Folders + Big PORTFOLIO Banner
+         ===================================================================== -->
+    <div class="dark-topo-zone">
+      <!-- SECTION 2: ABOUT ME (3-Column with Interactive Hover Lens Portrait) -->
+      <section class="about-section container" id="about">
+        <h2 class="mega-heading reveal" data-i18n="aboutHeading">About Me</h2>
+
+        <div class="about-hero-grid">
+          <!-- Left: Hi, I'm Rifat Ali Nurjaman + Unduh CV -->
+          <div class="about-left reveal">
+            <p class="hi-label" data-i18n="hiLabel">Halo, Saya</p>
+            <h3 class="about-name">Rifat Ali<br />Nurjaman</h3>
+            <p class="about-tagline-mono">
+              S1 Pendidikan Sistem &amp; Teknologi Informasi · UPI Purwakarta
+            </p>
+            <div class="about-cta-row">
+              <a
+                href="assets/CV_Rifat_Ali_Nurjaman.pdf"
+                download="CV_Rifat_Ali_Nurjaman.pdf"
+                class="btn-blue"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span data-i18n="hero.btnContact">Unduh CV</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Center: Interactive Dual-Layer Cursor Lens Portrait (Reference 00:05-00:12) -->
+          <div class="about-center reveal">
+            <div class="portrait-lens-stage" id="portraitLensStage">
+              <!-- Base Photo (Background Removed Cutout) -->
+              <img
+                src="assets/about-profile-cutout.png"
+                alt="Rifat Ali Nurjaman"
+                class="portrait-base"
+              />
+              <!-- Spider-Man Transparent Overlay inside circular cursor mask -->
+              <img
+                src="assets/spiderman-overlay.png"
+                alt="Spider-Man Hover Reveal"
+                class="portrait-reveal"
+                id="portraitReveal"
+              />
+              <div class="portrait-lens-ring" id="portraitLensRing" aria-hidden="true"></div>
+              <div class="portrait-bottom-fade" aria-hidden="true"></div>
+              <span class="lens-hint" id="lensHint" data-i18n="lensHint">Hover foto ✦</span>
+            </div>
+          </div>
+
+          <!-- Right: Summary + > View Projects -->
+          <div class="about-right reveal">
+            <p class="about-bio" data-i18n="about.p1" style="margin-bottom:24px;"></p>
+            <div class="about-cta-row">
+              <a href="#portfolio" class="btn-blue" id="jumpProjectsBtn">
+                <span>&gt;</span>
+                <span data-i18n="hero.btnProjects">Lihat Proyek Unggulan</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 3: EDUCATION & EXPERIENCE SIDE-BY-SIDE (Reference 00:12-00:19) -->
+        <div class="edu-exp-grid">
+          <!-- Left: Education + Languages + Skills Summary -->
+          <div class="edu-col reveal">
+            <h3 class="col-heading" data-i18n="about.eduTitle">Education</h3>
+            <div class="numbered-list">
+              <article class="numbered-item active-item">
+                <span class="num-circle logo-circle">
+                  <img src="assets/logo-upi.png" alt="Logo UPI" />
+                </span>
+                <div class="num-body">
+                  <div class="num-top">
+                    <div class="num-org-wrap">
+                      <h4>Universitas Pendidikan Indonesia</h4>
+                    </div>
+                    <span class="date-pill" data-i18n="about.eduPeriod">2024 – Sekarang</span>
+                  </div>
+                  <p class="num-role" data-i18n="about.eduDegree">S1 Pendidikan Sistem dan Teknologi Informasi</p>
+                  <p class="num-sub">Kampus Purwakarta · Purwakarta, Jawa Barat</p>
+                </div>
+              </article>
+            </div>
+
+            <!-- Languages & Target Focus -->
+            <div class="sub-info-panel">
+              <div class="sub-info-block">
+                <h4 data-i18n="about.langTitle">Bahasa</h4>
+                <div class="lang-chips">
+                  <span><strong data-i18n="about.langId">Bahasa Indonesia</strong> · <em data-i18n="about.langIdLevel">Penutur Asli</em></span>
+                  <span><strong data-i18n="about.langEn">Bahasa Inggris</strong> · <em data-i18n="about.langEnLevel">Fungsional</em></span>
+                </div>
+              </div>
+              <div class="sub-info-block">
+                <h4 data-i18n="about.focusTitle">Bidang Minat &amp; Fokus</h4>
+                <div class="focus-chip-cloud" id="focusTags"></div>
+              </div>
+            </div>
+
+            <!-- Compact Skills Accordion / Cards -->
+            <div class="skills-compact-wrap">
+              <h3 class="col-heading" style="margin-top:32px;" data-i18n="nav.skills">Keahlian</h3>
+              <div class="skills-mini-grid" id="skillsGrid"></div>
+            </div>
+          </div>
+
+          <!-- Right: Numbered Experience & Leadership Timeline -->
+          <div class="exp-col reveal">
+            <h3 class="col-heading" data-i18n="experienceHeading">Experience</h3>
+            <div class="numbered-list exp-scroll-list" id="experienceTimeline"></div>
+          </div>
+        </div>
+
+        <!-- SECTION 4: 3 INTERACTIVE 3D GLASS FOLDERS (Reference 00:20-00:25) -->
+        <div class="folders-row reveal" aria-label="Ringkasan Portofolio">
+          <!-- Folder 1: Projects -->
+          <button type="button" class="glass-folder" data-open-tab="projects">
+            <div class="folder-back"></div>
+            <div class="folder-papers">
+              <img src="assets/maba/dashboard.jpg" alt="MABA" class="paper p1" />
+              <img src="assets/chatbot/landing.jpg" alt="Chatbot Guru BK" class="paper p2" />
+              <img src="assets/strova/prototype.jpg" alt="Strova" class="paper p3" />
+            </div>
+            <div class="folder-front">
+              <div class="folder-count">
+                <strong>4</strong>
+                <span data-i18n-folder="projects">Projects</span>
+              </div>
+              <span class="folder-dots">•••</span>
+            </div>
+          </button>
+
+          <!-- Folder 2: Certificates -->
+          <button type="button" class="glass-folder" data-open-tab="certificates">
+            <div class="folder-back"></div>
+            <div class="folder-papers">
+              <img src="assets/sertifikat/Sertifikat_MTCNA.png" alt="MTCNA" class="paper p1" />
+              <img src="assets/sertifikat/Serifikat_Cybersecurity.png" alt="Cybersecurity" class="paper p2" />
+              <img src="assets/sertifikat/Sertifikat_AWS_Academy_Graduate_Machine_Learning_Foundations_Training_Badge_Badge20260501-31-1ytuag.png" alt="AWS ML" class="paper p3" />
+            </div>
+            <div class="folder-front">
+              <div class="folder-count">
+                <strong>18</strong>
+                <span data-i18n-folder="certificates">Certificates</span>
+              </div>
+              <span class="folder-dots">•••</span>
+            </div>
+          </button>
+
+          <!-- Folder 3: Awards -->
+          <button type="button" class="glass-folder" data-open-tab="awards">
+            <div class="folder-back"></div>
+            <div class="folder-papers">
+              <img src="assets/strova/team.jpg" alt="Juara 1 TECHNITY" class="paper p1" />
+              <img src="assets/sertifikat/Sertifikat_Duta_Hukum_Ham_Jawa_Barat.png" alt="Duta Hukum & HAM" class="paper p2" />
+              <img src="assets/strova/poster.jpg" alt="Poster Strova" class="paper p3" />
+            </div>
+            <div class="folder-front">
+              <div class="folder-count">
+                <strong>2</strong>
+                <span data-i18n-folder="awards">Awards</span>
+              </div>
+              <span class="folder-dots">•••</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- GIANT KINETIC ZOOM-THROUGH TRANSITION PORTAL (Reference 00:25-00:28) -->
+      <div class="portfolio-portal" id="portfolioPortal" aria-hidden="true">
+        <div class="portfolio-portal-sticky">
+          <div class="portal-word" id="portalWord">PORTFOLIO</div>
+          <div class="portal-white-flash" id="portalWhiteFlash"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         LIGHT TOPOGRAPHIC ZONE (00:27 - 00:41):
+         Tabbed Portfolio Carousel + Photo Collage + Contact & Comments Guestbook
+         ===================================================================== -->
+    <div class="light-topo-zone" id="lightZone">
+      <!-- SECTION 5: TABBED PORTFOLIO SHOWCASE (Projects | Certificates | Awards) -->
+      <section class="portfolio-light-section container" id="portfolio">
+        <h2 class="portfolio-light-heading reveal">Portfolio</h2>
+        <div class="portfolio-tabs-bar reveal" role="tablist" aria-label="Portfolio Categories">
+          <button type="button" class="ptab active" data-tab="projects" role="tab" aria-selected="true">
+            <span class="ptab-icon">&lt;/&gt;</span>
+            <span data-i18n-tab="projects">Projects</span>
+          </button>
+          <button type="button" class="ptab" data-tab="certificates" role="tab" aria-selected="false">
+            <span class="ptab-icon">🎓</span>
+            <span data-i18n-tab="certificates">Certificates</span>
+          </button>
+          <button type="button" class="ptab" data-tab="awards" role="tab" aria-selected="false">
+            <span class="ptab-icon">🏆</span>
+            <span data-i18n-tab="awards">Awards</span>
+          </button>
+        </div>
+
+        <!-- Category Sub-filters (only shown when Certificates tab is active) -->
+        <div class="cert-subfilters" id="certFiltersWrap" style="display: none;">
+          <div class="filter-bar" id="certFilters" role="tablist" aria-label="Filter Sertifikasi"></div>
+        </div>
+
+        <!-- Carousel Stage with Blue Prev/Next Arrows (Reference 00:28-00:33) -->
+        <div class="carousel-stage reveal">
+          <button type="button" class="carousel-arrow prev" id="carouselPrev" aria-label="Previous">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+
+          <div class="carousel-track" id="portfolioCarousel"></div>
+
+          <button type="button" class="carousel-arrow next" id="carouselNext" aria-label="Next">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- SECTION 6: 3D FLY-THROUGH PHOTO GALLERY (Reference 00:34-00:36) -->
+      <section class="collage-section" id="collageSection" aria-label="Dokumentasi Kegiatan">
+        <div class="collage-sticky">
+          <div class="collage-3d-stage" id="collage3dStage">
+            <figure class="collage-card" data-x="-23" data-y="13" data-rot="-6" data-start="0.00">
+              <img src="assets/strova/team.jpg" alt="Tim Strova Juara 1 TECHNITY" loading="lazy" />
+            </figure>
+            <figure class="collage-card" data-x="2" data-y="-15" data-rot="4" data-start="0.03">
+              <img src="assets/maba/team.jpg" alt="Tim Proyek MABA" loading="lazy" />
+            </figure>
+            <figure class="collage-card" data-x="23" data-y="8" data-rot="6" data-start="0.07">
+              <img src="assets/strova/booth.jpg" alt="Presentasi Booth Strova" loading="lazy" />
+            </figure>
+            <figure class="collage-card" data-x="-20" data-y="-15" data-rot="-5" data-start="0.16">
+              <img src="assets/profile.jpg" alt="Rifat Ali Nurjaman Public Speaking" loading="lazy" />
+            </figure>
+            <figure class="collage-card" data-x="16" data-y="16" data-rot="5" data-start="0.22">
+              <img src="assets/collage/moment-1.jpg" alt="Momen Kolaborasi & Diskusi" loading="lazy" />
+            </figure>
+            <figure class="collage-card" data-x="-7" data-y="16" data-rot="-3" data-start="0.28">
+              <img src="assets/collage/moment-2.jpg" alt="Eksplorasi Alam & Air Terjun" loading="lazy" />
+            </figure>
+            <figure class="collage-card" data-x="-24" data-y="2" data-rot="-7" data-start="0.35">
+              <img src="assets/collage/moment-3.jpg" alt="Demo Chatbot Guru BK bersama Guru BK" loading="lazy" />
+            </figure>
+            <figure class="collage-card" data-x="22" data-y="-14" data-rot="6" data-start="0.41">
+              <img src="assets/collage/moment-4.jpg" alt="Kegiatan Perkuliahan PSTI UPI" loading="lazy" />
+            </figure>
+            <figure class="collage-card" data-x="-8" data-y="-12" data-rot="-4" data-start="0.48">
+              <img src="assets/collage/moment-5.jpg" alt="In House Training Pengawas MOKA-KU UPI 2026" loading="lazy" />
+            </figure>
+            <figure class="collage-card" data-x="19" data-y="10" data-rot="5" data-start="0.54">
+              <img src="assets/collage/moment-6.jpg" alt="Kebersamaan Tim HIMA PSTI" loading="lazy" />
+            </figure>
+          </div>
+          <p class="collage-scroll-hint" id="collageScrollHint" data-i18n="collageHint">Gulir untuk menjelajah</p>
+        </div>
+      </section>
+
+      <!-- SECTION 7: CONTACT + FIND ME + INTERACTIVE COMMENTS (Reference 00:37-00:41) -->
+      <section class="contact-light-section container" id="contact">
+        <div class="contact-two-col">
+          <!-- Left Column: Hubungi + Find Me -->
+          <div class="contact-left-stack reveal">
+            <!-- Hubungi Card -->
+            <form class="light-card" id="contactForm">
+              <h2 class="light-card-title" data-i18n="contactBox.title">Hubungi</h2>
+              <p class="light-card-sub" data-i18n="contactBox.subtitle">
+                Ada yang mau didiskusikan? Langsung kirim pesan aja ya!
+              </p>
+
+              <div class="lform-group">
+                <span class="lform-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </span>
+                <input type="text" id="senderName" required placeholder="Nama Anda" data-i18n-placeholder="contactBox.namePh" />
+              </div>
+
+              <div class="lform-group">
+                <span class="lform-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </span>
+                <input type="text" id="senderSubject" required placeholder="Perihal / Email Anda" data-i18n-placeholder="contactBox.subjectPh" />
+              </div>
+
+              <div class="lform-group lform-textarea">
+                <span class="lform-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </span>
+                <textarea id="senderMessage" rows="4" required placeholder="Pesan Anda" data-i18n-placeholder="contactBox.msgPh"></textarea>
+              </div>
+
+              <div class="lform-btn-row">
+                <button type="submit" class="btn-blue btn-full">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                  <span data-i18n="contactBox.sendBtn">Kirim Pesan</span>
+                </button>
+                <button type="button" class="btn-outline-blue" id="sendWaBtn" title="Kirim via WhatsApp">
+                  WhatsApp
+                </button>
+              </div>
+            </form>
+
+            <!-- Find Me Card (Reference 00:38-00:40) -->
+            <div class="light-card find-me-card">
+              <h3 class="light-card-title sm" data-i18n="findMe.title">Temukan Saya</h3>
+
+              <div class="find-me-list">
+                <a href="https://www.linkedin.com/in/rifat-ali-nurjaman-40b766328/" target="_blank" rel="noopener noreferrer" class="find-me-row">
+                  <span class="fm-icon linkedin">in</span>
+                  <div class="fm-text">
+                    <strong data-i18n="findMe.linkedinTitle">Mari Terhubung</strong>
+                    <small data-i18n="findMe.linkedinSub">di LinkedIn</small>
+                  </div>
+                  <span class="fm-arrow">↗</span>
+                </a>
+
+                <a href="https://www.instagram.com/rifatalinurjaman/" target="_blank" rel="noopener noreferrer" class="find-me-row">
+                  <span class="fm-icon fm-icon-img">
+                    <img src="assets/icons/instagram.png" alt="Instagram" />
+                  </span>
+                  <div class="fm-text">
+                    <strong>Instagram</strong>
+                    <small>@rifatalinurjaman</small>
+                  </div>
+                  <span class="fm-arrow">↗</span>
+                </a>
+
+                <a href="https://wa.me/6287777634786" target="_blank" rel="noopener noreferrer" class="find-me-row">
+                  <span class="fm-icon fm-icon-img">
+                    <img src="assets/icons/whatsapp.png" alt="WhatsApp" />
+                  </span>
+                  <div class="fm-text">
+                    <strong>WhatsApp</strong>
+                    <small>0877-7763-4786</small>
+                  </div>
+                  <span class="fm-arrow">↗</span>
+                </a>
+
+                <button type="button" class="find-me-row" id="copyEmailContact">
+                  <span class="fm-icon fm-icon-img fm-icon-gmail">
+                    <img src="assets/icons/gmail.png" alt="Gmail" />
+                  </span>
+                  <div class="fm-text">
+                    <strong>Email</strong>
+                    <small>rifatalinurjamanow09@gmail.com</small>
+                  </div>
+                  <span class="fm-arrow">⧉</span>
+                </button>
+              </div>
+
+              <div class="find-me-photo-box">
+                <img src="assets/profile.jpg" alt="Rifat Ali Nurjaman" loading="lazy" />
+                <div class="fm-photo-caption">Purwakarta, Jawa Barat, Indonesia</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Tulis Komentar + Daftar Komentar (Reference 00:37-00:41) -->
+          <div class="contact-right-stack reveal">
+            <form class="light-card" id="commentForm">
+              <h2 class="light-card-title" data-i18n="commentBox.title">Tulis Komentar</h2>
+
+              <div class="cform-field">
+                <label for="commentName" data-i18n="commentBox.nameLabel">Nama</label>
+                <input type="text" id="commentName" required placeholder="Masukkan nama kamu" data-i18n-placeholder="commentBox.namePh" />
+              </div>
+
+              <div class="cform-field">
+                <label for="commentText" data-i18n="commentBox.commentLabel">Komentar</label>
+                <textarea id="commentText" rows="4" required placeholder="Tulis komentar kamu di sini..." data-i18n-placeholder="commentBox.commentPh"></textarea>
+              </div>
+
+              <div class="cform-field">
+                <label for="commentPhoto" data-i18n="commentBox.photoLabel">Foto Profil <small>(optional)</small></label>
+                <label class="file-upload-box" for="commentPhoto">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                  <span id="commentPhotoLabel" data-i18n="commentBox.choosePhoto">Pilih Foto Profil</span>
+                </label>
+                <input type="file" id="commentPhoto" accept="image/*" hidden />
+              </div>
+
+              <button type="submit" class="btn-blue btn-full">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                <span data-i18n="commentBox.submitBtn">Kirim Komentar</span>
+              </button>
+            </form>
+
+            <!-- Comments Feed Card -->
+            <div class="light-card comments-feed-card">
+              <div class="comments-feed-head">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                <h3><span data-i18n="commentBox.listTitle">Komentar</span> (<span id="commentCount">0</span>)</h3>
+              </div>
+              <div class="comments-list" id="commentsList"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <p>&copy; <span id="currentYear">2027</span> Rifat Ali Nurjaman. <span data-i18n="footer.rights">Hak cipta dilindungi.</span></p>
+          <a href="#home" class="footer-top-link" data-i18n="footer.backTop">Kembali ke atas ↑</a>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Project & Certificate Lightbox Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Tutup">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
